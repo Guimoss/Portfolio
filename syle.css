@@ -1,0 +1,15 @@
+        @media (max-width: 768px) {
+          /* Estilos para telas menores que 768px (tablets e smartphones) */
+          .menu {
+            width: 100%; /* O menu ocupa toda a largura da tela */
+          }
+        }
+body{
+  font-size: 18px;
+  background-color: black;
+  color: white;
+}
+footer{
+  background-color: rgb(27, 27, 31);
+  ;
+}
